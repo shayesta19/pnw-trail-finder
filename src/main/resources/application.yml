@@ -1,0 +1,27 @@
+spring:
+  application:
+    name: pnw-trail-finder
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+    default-property-inclusion: non_null
+
+server:
+  port: 8080
+
+trailfinder:
+  # rules = deterministic pattern matching, no credentials needed.
+  # llm    = language model extraction (requires an API key -- see README).
+  extractor: rules
+
+  # fixtures = bundled stand-in data. live = real SNOTEL/NWS/USFS/NPS clients (not yet implemented).
+  sources: fixtures
+
+  fixtures:
+    # Shifts the modelled snow line up or down for the whole season. Use a positive value to
+    # simulate a heavy snow year when generating eval cases.
+    snow-year-offset-ft: 0
+
+logging:
+  level:
+    com.shayesta.trailfinder: INFO

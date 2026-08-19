@@ -1,0 +1,31 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Secrets -- never commit an API key
+.env
+application-local.yml
+application-local.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Cached Overpass responses -- re-fetchable, and large
+scripts/.cache/
+
+# Your pasted WTA notes and the generated reconciliation reports
+scripts/wta-paste.txt
+scripts/osm-report.md
+scripts/wta-report.md
+
+# Python bytecode from the reconciliation scripts
+__pycache__/
+*.pyc

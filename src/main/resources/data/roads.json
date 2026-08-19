@@ -1,0 +1,380 @@
+[
+  {
+    "roadId": "FR-58",
+    "name": "FR 58 (Denny Creek Road)",
+    "surface": "paved",
+    "requiredVehicle": "PASSENGER_CAR",
+    "gateOpensMonth": 5,
+    "gateClosesMonth": 11,
+    "note": "potholes near the upper lot"
+  },
+  {
+    "roadId": "FR-9031",
+    "name": "FR 9031 (Ira Spring approach)",
+    "surface": "gravel",
+    "requiredVehicle": "PASSENGER_CAR",
+    "gateOpensMonth": 5,
+    "gateClosesMonth": 11,
+    "note": "rough but graded, fine for a sedan driven slowly"
+  },
+  {
+    "roadId": "FR-42",
+    "name": "FR 42 (Mount Pilchuck Road)",
+    "surface": "gravel with washboarding",
+    "requiredVehicle": "AWD",
+    "gateOpensMonth": 6,
+    "gateClosesMonth": 10,
+    "note": "deep potholes in the last 3 miles"
+  },
+  {
+    "roadId": "FR-39",
+    "name": "FR 39 (Glacier Creek Road, Heliotrope Ridge)",
+    "surface": "gravel",
+    "requiredVehicle": "AWD",
+    "gateOpensMonth": 6,
+    "gateClosesMonth": 10,
+    "note": "narrow with washouts in the last mile"
+  },
+  {
+    "roadId": "FR-37",
+    "name": "FR 37 (Skyline Divide Road)",
+    "surface": "rough gravel",
+    "requiredVehicle": "HIGH_CLEARANCE",
+    "gateOpensMonth": 7,
+    "gateClosesMonth": 10,
+    "note": "waterbars and exposed rock above the switchbacks"
+  },
+  {
+    "roadId": "FR-63",
+    "name": "FR 63 (Blanca Lake Road)",
+    "surface": "gravel",
+    "requiredVehicle": "AWD",
+    "gateOpensMonth": 6,
+    "gateClosesMonth": 10,
+    "note": "narrow with limited pullouts"
+  },
+  {
+    "roadId": "WA-20",
+    "name": "WA 20 (North Cascades Highway)",
+    "surface": "paved",
+    "requiredVehicle": "PASSENGER_CAR",
+    "gateOpensMonth": 5,
+    "gateClosesMonth": 11,
+    "note": "gates at Rainy and Washington Pass close for the winter and reopen once avalanche work finishes"
+  },
+  {
+    "roadId": "WA-542",
+    "name": "WA 542 (Mount Baker Highway to Artist Point)",
+    "surface": "paved",
+    "requiredVehicle": "PASSENGER_CAR",
+    "gateOpensMonth": 7,
+    "gateClosesMonth": 10,
+    "note": "plowed to Artist Point only in midsummer, the ski area lot is the winter turnaround"
+  },
+  {
+    "roadId": "MLH",
+    "name": "Mountain Loop Highway (Barlow Pass section)",
+    "surface": "gravel",
+    "requiredVehicle": "PASSENGER_CAR",
+    "gateOpensMonth": 5,
+    "gateClosesMonth": 11,
+    "note": "unpaved between Barlow Pass and Darrington, gated through the winter"
+  },
+  {
+    "roadId": "MORA-WR",
+    "name": "White River Road to Sunrise",
+    "surface": "paved",
+    "requiredVehicle": "PASSENGER_CAR",
+    "gateOpensMonth": 6,
+    "gateClosesMonth": 10,
+    "note": "park gate opens late, often not until early July after a heavy year"
+  },
+  {
+    "roadId": "OR-RIM",
+    "name": "Crater Lake Rim Drive",
+    "surface": "paved",
+    "requiredVehicle": "PASSENGER_CAR",
+    "gateOpensMonth": 7,
+    "gateClosesMonth": 10,
+    "note": "the full rim loop opens only after the plows finish, typically July"
+  },
+  {
+    "roadId": "FR-9030",
+    "name": "FR 9030 (Talapus Lake Road)",
+    "surface": "gravel",
+    "requiredVehicle": "PASSENGER_CAR",
+    "gateOpensMonth": 5,
+    "gateClosesMonth": 11,
+    "note": "short and well graded"
+  },
+  {
+    "roadId": "FR-4930",
+    "name": "FR 4930 (Box Canyon Road, Rachel Lake)",
+    "surface": "gravel",
+    "requiredVehicle": "PASSENGER_CAR",
+    "gateOpensMonth": 6,
+    "gateClosesMonth": 11,
+    "note": "washboarded but passable, slow going in the last 4 miles"
+  },
+  {
+    "roadId": "FR-4330",
+    "name": "FR 4330 (Cle Elum Valley Road, Salmon la Sac)",
+    "surface": "gravel",
+    "requiredVehicle": "AWD",
+    "gateOpensMonth": 7,
+    "gateClosesMonth": 10,
+    "note": "rutted past Salmon la Sac, snow lingers at the upper end"
+  },
+  {
+    "roadId": "FR-9737",
+    "name": "FR 9737 (North Fork Teanaway Road)",
+    "surface": "gravel",
+    "requiredVehicle": "PASSENGER_CAR",
+    "gateOpensMonth": 6,
+    "gateClosesMonth": 11,
+    "note": "graded to the Esmeralda trailhead"
+  },
+  {
+    "roadId": "FR-7601",
+    "name": "FR 7601 (Eightmile Road, Stuart Lake trailhead)",
+    "surface": "rough gravel",
+    "requiredVehicle": "HIGH_CLEARANCE",
+    "gateOpensMonth": 6,
+    "gateClosesMonth": 10,
+    "note": "badly rutted after the fire, low cars regularly turn back short of the lot"
+  },
+  {
+    "roadId": "FR-4065",
+    "name": "FR 4065 (Sunrise Mine Road, Vesper Peak)",
+    "surface": "rough gravel",
+    "requiredVehicle": "HIGH_CLEARANCE",
+    "gateOpensMonth": 7,
+    "gateClosesMonth": 10,
+    "note": "washed out sections with exposed rock"
+  },
+  {
+    "roadId": "FR-3065",
+    "name": "FR 3065 (Twin Lakes Road, Yellow Aster Butte)",
+    "surface": "gravel",
+    "requiredVehicle": "PASSENGER_CAR",
+    "gateOpensMonth": 7,
+    "gateClosesMonth": 10,
+    "note": "fine to the Yellow Aster trailhead, 4x4 only above it"
+  },
+  {
+    "roadId": "FR-3160",
+    "name": "FR 3160 (Schriebers Meadow, Park Butte)",
+    "surface": "gravel",
+    "requiredVehicle": "PASSENGER_CAR",
+    "gateOpensMonth": 6,
+    "gateClosesMonth": 10,
+    "note": "one shallow creek ford near the top"
+  },
+  {
+    "roadId": "FR-1540",
+    "name": "FR 1540 (Hidden Lake Lookout Road)",
+    "surface": "rough gravel",
+    "requiredVehicle": "HIGH_CLEARANCE",
+    "gateOpensMonth": 7,
+    "gateClosesMonth": 10,
+    "note": "steep with deep waterbars in the last 2 miles"
+  },
+  {
+    "roadId": "FR-3980",
+    "name": "FR 3980 (Cascade River Road)",
+    "surface": "gravel",
+    "requiredVehicle": "PASSENGER_CAR",
+    "gateOpensMonth": 6,
+    "gateClosesMonth": 10,
+    "note": "graded, but the last switchbacks hold snow into July"
+  },
+  {
+    "roadId": "FR-4340",
+    "name": "FR 4340 (Eagle Creek approach, Cooney Lake)",
+    "surface": "rough gravel",
+    "requiredVehicle": "HIGH_CLEARANCE",
+    "gateOpensMonth": 7,
+    "gateClosesMonth": 10,
+    "note": "long and rocky, no services after Carlton"
+  },
+  {
+    "roadId": "FR-9585",
+    "name": "FR 9585 (Mowich Lake Road)",
+    "surface": "rough gravel",
+    "requiredVehicle": "AWD",
+    "gateOpensMonth": 7,
+    "gateClosesMonth": 10,
+    "note": "17 miles of potholes, plan on an hour each way"
+  },
+  {
+    "roadId": "FR-84",
+    "name": "FR 84 (High Rock Lookout Road)",
+    "surface": "gravel",
+    "requiredVehicle": "AWD",
+    "gateOpensMonth": 6,
+    "gateClosesMonth": 10,
+    "note": "narrow shelf road with blind corners"
+  },
+  {
+    "roadId": "FR-77",
+    "name": "FR 77 (Mount Tahoma Trails approach)",
+    "surface": "gravel",
+    "requiredVehicle": "AWD",
+    "gateOpensMonth": 6,
+    "gateClosesMonth": 11,
+    "note": "the winter route starts at the lower sno-park when this is snowed in"
+  },
+  {
+    "roadId": "FR-90",
+    "name": "FR 90 (Lewis River Road)",
+    "surface": "paved",
+    "requiredVehicle": "PASSENGER_CAR",
+    "gateOpensMonth": 5,
+    "gateClosesMonth": 11,
+    "note": "long approach, fill up before Cougar"
+  },
+  {
+    "roadId": "FR-3062",
+    "name": "FR 3062 (Falls Creek Falls Road)",
+    "surface": "gravel",
+    "requiredVehicle": "PASSENGER_CAR",
+    "gateOpensMonth": 5,
+    "gateClosesMonth": 11,
+    "note": "well graded off the Wind River Highway"
+  },
+  {
+    "roadId": "FR-2150",
+    "name": "FR 2150 (Snowgrass Flats approach)",
+    "surface": "gravel",
+    "requiredVehicle": "PASSENGER_CAR",
+    "gateOpensMonth": 7,
+    "gateClosesMonth": 10,
+    "note": "opens late, the Goat Rocks hold snow into midsummer"
+  },
+  {
+    "roadId": "FR-2160",
+    "name": "FR 2160 (Walupt Lake Road)",
+    "surface": "gravel",
+    "requiredVehicle": "PASSENGER_CAR",
+    "gateOpensMonth": 7,
+    "gateClosesMonth": 10,
+    "note": "dusty and washboarded, 16 miles off US 12"
+  },
+  {
+    "roadId": "FR-88",
+    "name": "FR 88 (Horseshoe Lake, Mount Adams)",
+    "surface": "rough gravel",
+    "requiredVehicle": "HIGH_CLEARANCE",
+    "gateOpensMonth": 7,
+    "gateClosesMonth": 10,
+    "note": "loose rock on the climb out of the Lewis River valley"
+  },
+  {
+    "roadId": "FR-1204",
+    "name": "FR 1204 (Quartz Mountain Road)",
+    "surface": "gravel",
+    "requiredVehicle": "AWD",
+    "gateOpensMonth": 6,
+    "gateClosesMonth": 10,
+    "note": "narrow with steep pitches near the ridge"
+  },
+  {
+    "roadId": "FR-2419",
+    "name": "FR 2419 (Mount Ellinor upper trailhead road)",
+    "surface": "gravel",
+    "requiredVehicle": "AWD",
+    "gateOpensMonth": 6,
+    "gateClosesMonth": 11,
+    "note": "the lower trailhead stays reachable in a sedan year round"
+  },
+  {
+    "roadId": "FR-2340",
+    "name": "FR 2340 (High Steel Bridge Road)",
+    "surface": "paved then gravel",
+    "requiredVehicle": "PASSENGER_CAR",
+    "gateOpensMonth": 4,
+    "gateClosesMonth": 11,
+    "note": "active logging traffic on weekdays"
+  },
+  {
+    "roadId": "FR-6024",
+    "name": "FR 6024 (Barclay Lake Road)",
+    "surface": "gravel",
+    "requiredVehicle": "PASSENGER_CAR",
+    "gateOpensMonth": 5,
+    "gateClosesMonth": 11,
+    "note": "short and well graded off US 2"
+  },
+  {
+    "roadId": "FR-6700",
+    "name": "FR 6700 (Smithbrook Road)",
+    "surface": "gravel",
+    "requiredVehicle": "PASSENGER_CAR",
+    "gateOpensMonth": 7,
+    "gateClosesMonth": 10,
+    "note": "steep switchbacks, snowed in until midsummer"
+  },
+  {
+    "roadId": "FR-41",
+    "name": "FR 41 (Tupso Pass, Three Fingers)",
+    "surface": "rough gravel",
+    "requiredVehicle": "HIGH_CLEARANCE",
+    "gateOpensMonth": 7,
+    "gateClosesMonth": 10,
+    "note": "washed out well below the old trailhead"
+  },
+  {
+    "roadId": "FR-1107",
+    "name": "FR 1107 (Watson Lakes, Baker Lake)",
+    "surface": "gravel",
+    "requiredVehicle": "AWD",
+    "gateOpensMonth": 7,
+    "gateClosesMonth": 10,
+    "note": "long climb above Baker Lake, rutted near the top"
+  },
+  {
+    "roadId": "FR-1091",
+    "name": "FR 1091 (Thornton Lakes Road)",
+    "surface": "rough gravel",
+    "requiredVehicle": "AWD",
+    "gateOpensMonth": 7,
+    "gateClosesMonth": 10,
+    "note": "narrow and steep, no turnaround before the lot"
+  },
+  {
+    "roadId": "FR-4440",
+    "name": "FR 4440 (Twisp River Road)",
+    "surface": "gravel",
+    "requiredVehicle": "PASSENGER_CAR",
+    "gateOpensMonth": 6,
+    "gateClosesMonth": 10,
+    "note": "graded most of the way up the Twisp valley"
+  },
+  {
+    "roadId": "FR-5400",
+    "name": "FR 5400 (Slate Pass, Buckskin Ridge)",
+    "surface": "rough gravel",
+    "requiredVehicle": "HIGH_CLEARANCE",
+    "gateOpensMonth": 7,
+    "gateClosesMonth": 10,
+    "note": "one of the highest roads in the state, opens late"
+  },
+  {
+    "roadId": "FR-7810",
+    "name": "FR 7810 (Summit Lake Road)",
+    "surface": "rough gravel",
+    "requiredVehicle": "HIGH_CLEARANCE",
+    "gateOpensMonth": 7,
+    "gateClosesMonth": 10,
+    "note": "badly potholed final three miles"
+  },
+  {
+    "roadId": "FR-1828",
+    "name": "FR 1828 (Top Spur, Mount Hood)",
+    "surface": "gravel",
+    "requiredVehicle": "PASSENGER_CAR",
+    "gateOpensMonth": 7,
+    "gateClosesMonth": 10,
+    "note": "potholed but passable to the Top Spur trailhead"
+  }
+]

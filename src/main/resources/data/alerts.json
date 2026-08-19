@@ -1,0 +1,263 @@
+[
+  {
+    "id": "MBS-2026-014",
+    "trailId": "blanca-lake",
+    "title": "Trail closed above the saddle for tread reconstruction",
+    "severity": "closure",
+    "blocking": true,
+    "startsOn": "2026-07-01",
+    "endsOn": "2026-09-30"
+  },
+  {
+    "id": "MBS-2026-021",
+    "trailId": "lake-twentytwo",
+    "title": "Parking lot fills before 8am on weekends",
+    "severity": "advisory",
+    "blocking": false,
+    "startsOn": "2026-06-01",
+    "endsOn": "2026-10-15"
+  },
+  {
+    "id": "MORA-2026-003",
+    "trailId": "comet-falls",
+    "title": "Bridge out at Van Trump Creek, no safe crossing",
+    "severity": "closure",
+    "blocking": true,
+    "startsOn": "2026-05-15",
+    "endsOn": "2026-11-01"
+  },
+  {
+    "id": "MORA-2026-009",
+    "trailId": "naches-peak-loop",
+    "title": "Timed entry reservation required 7am to 3pm",
+    "severity": "advisory",
+    "blocking": false,
+    "startsOn": "2026-05-24",
+    "endsOn": "2026-09-02"
+  },
+  {
+    "id": "OLYM-2026-002",
+    "trailId": "hurricane-hill",
+    "title": "Hurricane Ridge Road closed weekdays for paving",
+    "severity": "closure",
+    "blocking": true,
+    "startsOn": "2026-04-01",
+    "endsOn": "2026-06-30"
+  },
+  {
+    "id": "MBS-2026-030",
+    "trailId": "mount-pilchuck",
+    "title": "Lookout cabin closed, trail open",
+    "severity": "advisory",
+    "blocking": false,
+    "startsOn": "2026-06-01",
+    "endsOn": "2026-12-31"
+  },
+  {
+    "id": "OKA-2026-007",
+    "trailId": "cooney-lake",
+    "title": "Eagle Creek trail closed for post-fire hazard tree removal",
+    "severity": "closure",
+    "blocking": true,
+    "startsOn": "2026-06-01",
+    "endsOn": "2026-10-31"
+  },
+  {
+    "id": "CRGN-2026-002",
+    "trailId": "eagle-creek-punch-bowl",
+    "title": "Cliff-edge section closed for cable and railing replacement",
+    "severity": "closure",
+    "blocking": true,
+    "startsOn": "2026-04-15",
+    "endsOn": "2026-07-15"
+  },
+  {
+    "id": "OLYM-2026-011",
+    "trailId": "mount-storm-king",
+    "title": "Summit ropes removed, the trail officially ends below the rope section",
+    "severity": "advisory",
+    "blocking": false,
+    "startsOn": "2026-05-01",
+    "endsOn": "2026-11-30"
+  },
+  {
+    "id": "OKA-2026-019",
+    "trailId": "the-enchantments",
+    "title": "Core zone day use requires a permit from the lottery, June 15 to October 15",
+    "severity": "advisory",
+    "blocking": false,
+    "startsOn": "2026-06-15",
+    "endsOn": "2026-10-15"
+  },
+  {
+    "id": "CRGN-2026-008",
+    "trailId": "dog-mountain",
+    "title": "Permit required on weekends during the wildflower bloom",
+    "severity": "advisory",
+    "blocking": false,
+    "startsOn": "2026-04-24",
+    "endsOn": "2026-06-15"
+  },
+  {
+    "id": "CRGN-2026-012",
+    "trailId": "multnomah-falls",
+    "title": "Timed use permit required 9am to 6pm",
+    "severity": "advisory",
+    "blocking": false,
+    "startsOn": "2026-05-24",
+    "endsOn": "2026-09-06"
+  },
+  {
+    "id": "MORA-2026-021",
+    "trailId": "sunrise-rim",
+    "title": "Sunrise road opening delayed by snow removal",
+    "severity": "closure",
+    "blocking": true,
+    "startsOn": "2026-05-01",
+    "endsOn": "2026-06-28"
+  },
+  {
+    "id": "MBS-2026-044",
+    "trailId": "heliotrope-ridge",
+    "title": "Three unbridged creek crossings, high water on warm afternoons",
+    "severity": "advisory",
+    "blocking": false,
+    "startsOn": "2026-06-01",
+    "endsOn": "2026-09-30"
+  },
+  {
+    "id": "NOCA-2026-005",
+    "trailId": "cascade-pass",
+    "title": "Parking lot fills by 7am, no roadside parking on Cascade River Road",
+    "severity": "advisory",
+    "blocking": false,
+    "startsOn": "2026-07-01",
+    "endsOn": "2026-09-30"
+  },
+  {
+    "id": "MORA-2026-901",
+    "trailId": "tolmie-peak",
+    "title": "Flagged closed in the saved trail list -- cause and dates unconfirmed, check the agency before going",
+    "severity": "advisory",
+    "blocking": false,
+    "startsOn": "2026-01-01",
+    "endsOn": "2026-12-31"
+  },
+  {
+    "id": "MBS-2026-902",
+    "trailId": "kendall-peak-lakes",
+    "title": "Flagged closed in the saved trail list -- cause and dates unconfirmed, check the agency before going",
+    "severity": "advisory",
+    "blocking": false,
+    "startsOn": "2026-01-01",
+    "endsOn": "2026-12-31"
+  },
+  {
+    "id": "MORA-2026-903",
+    "trailId": "burroughs-mountain",
+    "title": "Flagged closed in the saved trail list -- cause and dates unconfirmed, check the agency before going",
+    "severity": "advisory",
+    "blocking": false,
+    "startsOn": "2026-01-01",
+    "endsOn": "2026-12-31"
+  },
+  {
+    "id": "OKA-2026-904",
+    "trailId": "cutthroat-lake",
+    "title": "Flagged closed in the saved trail list -- cause and dates unconfirmed, check the agency before going",
+    "severity": "advisory",
+    "blocking": false,
+    "startsOn": "2026-01-01",
+    "endsOn": "2026-12-31"
+  },
+  {
+    "id": "MBS-2026-905",
+    "trailId": "watson-anderson-lakes",
+    "title": "Flagged closed in the saved trail list -- cause and dates unconfirmed, check the agency before going",
+    "severity": "advisory",
+    "blocking": false,
+    "startsOn": "2026-01-01",
+    "endsOn": "2026-12-31"
+  },
+  {
+    "id": "MBS-2026-906",
+    "trailId": "summit-lake",
+    "title": "Flagged closed in the saved trail list -- cause and dates unconfirmed, check the agency before going",
+    "severity": "advisory",
+    "blocking": false,
+    "startsOn": "2026-01-01",
+    "endsOn": "2026-12-31"
+  },
+  {
+    "id": "GPNF-2026-907",
+    "trailId": "high-rock-lookout",
+    "title": "Flagged closed in the saved trail list -- cause and dates unconfirmed, check the agency before going",
+    "severity": "advisory",
+    "blocking": false,
+    "startsOn": "2026-01-01",
+    "endsOn": "2026-12-31"
+  },
+  {
+    "id": "OKA-2026-908",
+    "trailId": "silver-lake-buckskin",
+    "title": "Flagged closed in the saved trail list -- cause and dates unconfirmed, check the agency before going",
+    "severity": "advisory",
+    "blocking": false,
+    "startsOn": "2026-01-01",
+    "endsOn": "2026-12-31"
+  },
+  {
+    "id": "OKA-2026-909",
+    "trailId": "tuck-and-robin-lakes",
+    "title": "Flagged closed in the saved trail list -- cause and dates unconfirmed, check the agency before going",
+    "severity": "advisory",
+    "blocking": false,
+    "startsOn": "2026-01-01",
+    "endsOn": "2026-12-31"
+  },
+  {
+    "id": "MBS-2026-910",
+    "trailId": "kendall-katwalk",
+    "title": "Flagged closed in the saved trail list -- cause and dates unconfirmed, check the agency before going",
+    "severity": "advisory",
+    "blocking": false,
+    "startsOn": "2026-01-01",
+    "endsOn": "2026-12-31"
+  },
+  {
+    "id": "OKA-2026-911",
+    "trailId": "jade-lake",
+    "title": "Flagged closed in the saved trail list -- cause and dates unconfirmed, check the agency before going",
+    "severity": "advisory",
+    "blocking": false,
+    "startsOn": "2026-01-01",
+    "endsOn": "2026-12-31"
+  },
+  {
+    "id": "OKA-2026-912",
+    "trailId": "pea-soup-lake",
+    "title": "Flagged closed in the saved trail list -- cause and dates unconfirmed, check the agency before going",
+    "severity": "advisory",
+    "blocking": false,
+    "startsOn": "2026-01-01",
+    "endsOn": "2026-12-31"
+  },
+  {
+    "id": "MORA-2026-913",
+    "trailId": "tamanos-mountain",
+    "title": "Flagged closed in the saved trail list -- cause and dates unconfirmed, check the agency before going",
+    "severity": "advisory",
+    "blocking": false,
+    "startsOn": "2026-01-01",
+    "endsOn": "2026-12-31"
+  },
+  {
+    "id": "MBS-2026-914",
+    "trailId": "blanca-lake",
+    "title": "Flagged closed in the saved trail list -- cause and dates unconfirmed, check the agency before going",
+    "severity": "advisory",
+    "blocking": false,
+    "startsOn": "2026-01-01",
+    "endsOn": "2026-12-31"
+  }
+]

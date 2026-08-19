@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PNW Trail Finder</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>&#127956;</text></svg>">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <svg class="mark" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M2 20h20L14.5 6 11 12.5 9 9.5z"/>
+      <path class="snow" d="M12.4 9.3 14.5 6l2.6 4.8-1.5-.6-1.4.9-1.3-.9z"/>
+    </svg>
+    <div>
+      <h1>PNW Trail Finder</h1>
+      <p class="tagline">Constraint-aware search over snow, road, closure &amp; weather data</p>
+    </div>
+  </div>
+  <nav class="tabs" role="tablist">
+    <button class="tab is-active" role="tab" data-view="search">Search</button>
+    <button class="tab" role="tab" data-view="catalog">Catalog</button>
+  </nav>
+</header>
+
+<!-- ─────────────────────────── SEARCH ─────────────────────────── -->
+<main id="view-search" class="view">
+
+  <section class="panel query-panel">
+    <form id="search-form">
+      <label class="field-label" for="query">Ask in plain English</label>
+      <div class="query-row">
+        <textarea id="query" name="query" rows="2" maxlength="500" spellcheck="false"
+          placeholder="day hike under 6 miles near Snoqualmie Pass this weekend, no snow, dog friendly, my Civic has to make it"></textarea>
+        <button type="submit" id="run" class="btn-primary">
+          <span class="btn-text">Search</span>
+          <span class="spinner" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <div class="controls">
+        <label class="ctl">
+          <span>As of</span>
+          <input type="date" id="asOf">
+        </label>
+        <label class="ctl">
+          <span>Limit</span>
+          <input type="number" id="limit" value="5" min="1" max="50">
+        </label>
+        <span class="char-count"><span id="char-n">0</span>/500</span>
+      </div>
+
+      <div class="examples">
+        <span class="examples-label">Try</span>
+        <div id="example-chips" class="chips"></div>
+      </div>
+    </form>
+  </section>
+
+  <div id="error" class="panel error" hidden></div>
+
+  <section id="empty-state" class="panel empty">
+    <p>Enter a query above. Hard constraints <em>reject</em> trails; soft constraints only <em>reorder</em> them.</p>
+    <p class="muted">Every result comes back with the values that were checked and where they came from.</p>
+  </section>
+
+  <div id="results" hidden>
+
+    <!-- How the query was read -->
+    <section class="panel">
+      <div class="panel-head">
+        <h2>How your query was read</h2>
+        <div class="head-meta">
+          <span class="pill">extractor: <b id="extractor-name">—</b></span>
+          <span class="pill">target date: <b id="target-date">—</b></span>
+        </div>
+      </div>
+      <div class="reading">
+        <div class="reading-col">
+          <h3 class="hard-h">Hard <span class="sub">— a trail failing any one of these is dropped</span></h3>
+          <ul id="hard-list" class="constraint-list"></ul>
+        </div>
+        <div class="reading-col">
+          <h3 class="soft-h">Soft <span class="sub">— these only change the order</span></h3>
+          <ul id="soft-list" class="constraint-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cost-ordered chain -->
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Cost-ordered tool chain</h2>
+        <div class="head-meta">
+          <span class="pill">catalog <b id="d-catalog">—</b></span>
+          <span class="pill pill-warn">lookups <b id="d-performed">—</b></span>
+          <span class="pill pill-good">avoided <b id="d-avoided">—</b></span>
+        </div>
+      </div>
+      <div id="chain" class="chain"></div>
+      <p id="chain-note" class="muted chain-note"></p>
+    </section>
+
+    <!-- Ranked results -->
+    <section class="results-head">
+      <h2><span id="result-count">0</span> trails passed every hard constraint</h2>
+      <label class="toggle"><input type="checkbox" id="show-checks" checked> show evidence</label>
+    </section>
+    <div id="trail-list" class="trail-list"></div>
+    <div id="no-results" class="panel empty" hidden>
+      <p>No trail satisfied every hard constraint on this date.</p>
+      <p class="muted">That is the intended behaviour — the chain fails closed rather than relaxing a requirement. Check the rejections below to see which constraint did the work.</p>
+    </div>
+
+    <!-- Rejections -->
+    <details class="panel details" id="rejected-block">
+      <summary><span id="rejected-count">0</span> trails rejected — first constraint each one failed</summary>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr><th>Trail</th><th>Stage</th><th>Constraint</th><th>Observed</th><th>Source</th></tr>
+          </thead>
+          <tbody id="rejected-body"></tbody>
+        </table>
+      </div>
+    </details>
+
+    <details class="panel details">
+      <summary>Raw JSON response</summary>
+      <pre id="raw-json" class="raw"></pre>
+    </details>
+  </div>
+</main>
+
+<!-- ─────────────────────────── CATALOG ─────────────────────────── -->
+<main id="view-catalog" class="view" hidden>
+  <section class="panel">
+    <div class="panel-head">
+      <h2>Trail catalog <span class="muted" id="catalog-count"></span></h2>
+      <input type="search" id="catalog-filter" class="filter-input" placeholder="filter by name or region…">
+    </div>
+    <p class="muted">The universe every search is drawn from — <code>GET /api/trails</code>. Static attributes only; snow, road, weather and closures are looked up per request.</p>
+    <div class="table-wrap">
+      <table class="data-table sortable">
+        <thead>
+          <tr>
+            <th data-sort="name">Name</th>
+            <th data-sort="region">Region</th>
+            <th data-sort="agency">Agency</th>
+            <th data-sort="roundTripMiles" class="num">Miles</th>
+            <th data-sort="elevationGainFt" class="num">Gain</th>
+            <th data-sort="highPointElevationFt" class="num">High pt</th>
+            <th data-sort="driveMinutesFromSeattle" class="num">Drive</th>
+            <th data-sort="dogsAllowed">Dogs</th>
+            <th data-sort="permitRequired">Permit</th>
+            <th>Features</th>
+          </tr>
+        </thead>
+        <tbody id="catalog-body"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
